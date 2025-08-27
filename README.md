@@ -1,4 +1,4 @@
-### Programming & Development  
+### Programming & Development Experance
 
 | Languages | Backend | Frontend / UX | Mobile |
 |-----------|--------|---------------|--------|
@@ -7,7 +7,7 @@
 | ![C](https://img.shields.io/badge/Code-C-blue?logo=c) | ![Java Servlets](https://img.shields.io/badge/Backend-Java_Servlets-orange?logo=coffeescript) | ![JavaScript](https://img.shields.io/badge/Code-JavaScript-yellow?logo=javascript) |  |
 | ![SQL](https://img.shields.io/badge/Code-SQL-lightgrey?logo=mysql) |  |  |  |
 
-
+---
 ### Data & Analytics  
 
 | Math & Stats | Machine Learning | Databases | Power Platform |
@@ -16,6 +16,7 @@
 | ![Discrete Math](https://img.shields.io/badge/Math-Discrete_Math-lightgrey) | ![Data Analytics](https://img.shields.io/badge/Data-Analytics-darkblue?logo=tableau) | ![MongoDB](https://img.shields.io/badge/Database-MongoDB-brightgreen?logo=mongodb&logoColor=white) | ![Power Automate](https://img.shields.io/badge/Tool-Power_Automate-blue?logo=microsoftpowerautomate&logoColor=white) |
 |  |  | ![SQLite](https://img.shields.io/badge/Database-SQLite-lightgrey?logo=sqlite&logoColor=white) | ![Power Apps](https://img.shields.io/badge/Tool-Power_Apps-purple?logo=microsoftpowerapps&logoColor=white) |
 |  |  |  | ![Power Automate Flows](https://img.shields.io/badge/Tool-Power_Flows-lightblue?logo=microsoftpowerautomate&logoColor=white) |
+
 ---
 
 Welcome to my **Read me**
@@ -50,16 +51,15 @@ You can explore my portfolio directly here:
 
 ### NiSource  
 **Operations Coordinator**  
-*Jan 2012 – Oct 2013 · 1 yr 10 mos*  
 - Coordinated daily operations in a utilities environment.  
-- Monitored workflows, maintained schedules, and ensured **operational efficiency**.  
+- Monitored workflows, maintained schedules, and ensured operational efficiency.  
 
 ---
 
 ### Tru-Check  
 **Data Analyst**  
 - Collected and analyzed data for utility field services.  
-- Created reports to support **operational decision-making**.  
+- Created reports to support operational decision-making.  
 
 ---
 
@@ -75,6 +75,7 @@ You can explore my portfolio directly here:
 - Enforced laws, regulations, and military discipline.  
 - Conducted patrols, investigations, and supported base security operations.
 
+---
 ## Education
 
 | Degree | Institution | Year |
@@ -87,4 +88,4 @@ You can explore my portfolio directly here:
 If you’d like to connect, collaborate, or provide feedback, feel free to reach out:  
 - **GitHub:** [@French-Brian](https://github.com/French-Brian)  
 - **LinkedIn:** [Brian French](https://www.linkedin.com/in/brian-french-64485654/)
-- **Email:** b22@outlook.com 
+- **Email:** b22french@outlook.com 
