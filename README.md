@@ -3,9 +3,10 @@
 | Languages | Backend | Frontend / UX | Mobile |
 |-----------|--------|---------------|--------|
 | ![Python](https://img.shields.io/badge/Code-Python-yellow?logo=python) | ![Node.js](https://img.shields.io/badge/Backend-Node.js-green?logo=node.js) | ![UX Design](https://img.shields.io/badge/Focus-UX_Design-blueviolet?logo=figma&logoColor=white) | ![Dart](https://img.shields.io/badge/Language-Dart-blue?logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?logo=flutter&logoColor=white) |
-| ![Java](https://img.shields.io/badge/Code-Java-red?logo=java) | ![Express](https://img.shields.io/badge/Backend-Express-black?logo=express) |  | ![KivyMD](https://img.shields.io/badge/Framework-KivyMD-4B8BBE?logo=python&logoColor=white) |
-| ![C](https://img.shields.io/badge/Code-C-blue?logo=c) | ![Java Servlets](https://img.shields.io/badge/Backend-Java_Servlets-orange?logo=coffeescript) | ![JavaScript](https://img.shields.io/badge/Code-JavaScript-yellow?logo=javascript) |  |
+| ![Java](https://img.shields.io/badge/Code-Java-red?logo=java) | ![Express](https://img.shields.io/badge/Backend-Express-black?logo=express) | ![JavaScript](https://img.shields.io/badge/Code-JavaScript-yellow?logo=javascript)  | ![KivyMD](https://img.shields.io/badge/Framework-KivyMD-4B8BBE?logo=python&logoColor=white) |
+| ![C](https://img.shields.io/badge/Code-C-blue?logo=c) | ![Java Servlets](https://img.shields.io/badge/Backend-Java_Servlets-orange?logo=coffeescript) | |  |
 | ![SQL](https://img.shields.io/badge/Code-SQL-lightgrey?logo=mysql) |  |  |  |
+| ![R](https://img.shields.io/badge/Code-R-green?logo=R) |  |  |  |
 
 ---
 ### Data & Analytics  
