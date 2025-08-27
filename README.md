@@ -31,14 +31,9 @@ This portfolio includes:
 - Projects that highlight my skills in design, development, and problem-solving 
 
 ##  Live Demo  
-You can explore my portfolio directly here:  
-[My GitHub Pages Site](https://<your-username>.github.io/)  
 
-##  Built With  
-- **HTML / CSS / JavaScript**  
-- **Python / Java / SQL**  
-- **Machine Learning & Data Analytics**  
-- **GitHub Pages** for hosting
+🚧 **UNDER CONSTRUCTION** 🚧  
+
 
 ## Work Experience  
 
