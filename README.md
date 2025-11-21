@@ -26,7 +26,8 @@ This repository is dedicated to hosting and presenting my work using **GitHub Pa
 
 ##  What You’ll Find Here  
 This portfolio includes:  
-- Web applications 
+- Web applications (capstone app)
+   - https://maneevnet.vercel.app 
 - Coding experiments 
 - Projects that highlight my skills in design, development, and problem-solving 
 
