@@ -1,270 +1,149 @@
-
-/* =====================================
-   ONLINE RESUME - MAIN STYLESHEET
-   ===================================== */
-
-/* 1. Global Reset */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
-    line-height: 1.6;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
 }
 
-/* 2. Main Resume Container */
-.resume-container {
-    max-width: 1000px;
-    margin: 40px auto;
-    background-color: #ffffff;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
-    border-radius: 10px;
-    overflow: hidden;
+header {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
 }
 
-/* 3. Header Section */
-.resume-header {
-    background: linear-gradient(135deg, #172b4d, #284b75);
-    color: #ffffff;
-    padding: 45px 50px;
-    text-align: center;
+header h1 {
+  margin-bottom: 5px;
+  font-size: 2.5rem;
 }
 
-.resume-header h1 {
-    font-size: 36px;
-    font-weight: 700;
-    margin-bottom: 8px;
-    letter-spacing: 1px;
+header p {
+  color: #d1d5db;
 }
 
-.resume-header h2 {
-    font-size: 19px;
-    font-weight: 400;
-    color: #d6e4f0;
-    margin-bottom: 18px;
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
 }
 
-.contact-info {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    font-size: 14px;
+section {
+  background: white;
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
 }
 
-.contact-info a {
-    color: #ffffff;
-    text-decoration: none;
+h2 {
+  color: #1f2937;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 10px;
 }
 
-.contact-info a:hover {
-    color: #80c7ff;
-    text-decoration: underline;
+h3 {
+  color: #2563eb;
+  margin-top: 25px;
+}
+h6 {
+  color: #dce3f3;
+  margin-top: 3px;
 }
 
-/* 4. Resume Content Layout */
-.resume-content {
-    display: grid;
-    grid-template-columns: 300px 1fr;
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
 }
 
-/* 5. Sidebar */
-.sidebar {
-    background-color: #f0f3f7;
-    padding: 35px 30px;
+th,
+td {
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  text-align: left;
+  vertical-align: middle;
 }
 
-.sidebar section {
-    margin-bottom: 30px;
+th {
+  background: #1f2937;
+  color: white;
 }
 
-/* 6. Main Content */
-.main-content {
-    padding: 35px 40px;
+tr:nth-child(even) {
+  background: #f9fafb;
 }
 
-.main-content section {
-    margin-bottom: 35px;
+td img {
+  margin: 3px;
+  max-width: 100%;
 }
 
-/* 7. Section Headings */
-section h3 {
-    color: #172b4d;
-    font-size: 19px;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    border-bottom: 2px solid #3c82bd;
-    padding-bottom: 8px;
-    margin-bottom: 18px;
+ul {
+  padding-left: 25px;
 }
 
-/* 8. Summary */
-.summary p {
-    font-size: 15px;
-    color: #555555;
+li {
+  margin-bottom: 8px;
 }
 
-/* 9. Work Experience */
-.experience-item,
-.education-item {
-    margin-bottom: 24px;
-}
-
-.experience-item h4,
-.education-item h4 {
-    font-size: 17px;
-    color: #263b59;
-    margin-bottom: 3px;
-}
-
-.company,
-.school {
-    font-weight: 600;
-    color: #3c82bd;
-    font-size: 14px;
-}
-
-.date {
-    display: block;
-    color: #777777;
-    font-size: 13px;
-    margin: 5px 0 10px;
-}
-
-.experience-item ul {
-    padding-left: 20px;
-    color: #555555;
-    font-size: 14px;
-}
-
-.experience-item li {
-    margin-bottom: 6px;
-}
-
-/* 10. Skills */
-.skills-list {
-    list-style: none;
-}
-
-.skills-list li {
-    background-color: #ffffff;
-    border-left: 4px solid #3c82bd;
-    padding: 9px 12px;
-    margin-bottom: 9px;
-    font-size: 14px;
-    border-radius: 4px;
-}
-
-/* 11. Certifications */
-.certification-list {
-    padding-left: 18px;
-    font-size: 14px;
-}
-
-.certification-list li {
-    margin-bottom: 8px;
-}
-
-/* 12. Projects */
-.project-item {
-    margin-bottom: 20px;
-}
-
-.project-item h4 {
-    color: #263b59;
-    font-size: 16px;
-}
-
-.project-item p {
-    color: #555555;
-    font-size: 14px;
-}
-
-/* 13. Links */
 a {
-    color: #2879b9;
-    transition: color 0.2s ease;
+  color: #2563eb;
+  text-decoration: none;
 }
 
 a:hover {
-    color: #172b4d;
+  text-decoration: underline;
 }
 
-/* 14. Footer */
-.resume-footer {
-    background-color: #172b4d;
-    color: #ffffff;
-    text-align: center;
-    padding: 18px;
-    font-size: 13px;
+.experience {
+  border-left: 4px solid #2563eb;
+  padding-left: 18px;
+  margin: 25px 0;
 }
 
-/* 15. Responsive Design */
-@media screen and (max-width: 768px) {
-    .resume-container {
-        margin: 15px;
-    }
-
-    .resume-content {
-        grid-template-columns: 1fr;
-    }
-
-    .resume-header {
-        padding: 35px 20px;
-    }
-
-    .resume-header h1 {
-        font-size: 28px;
-    }
-
-    .sidebar,
-    .main-content {
-        padding: 25px;
-    }
-
-    .contact-info {
-        flex-direction: column;
-        gap: 5px;
-    }
+.job-title {
+  font-weight: bold;
+  color: #555;
 }
 
-/* 16. Print-Friendly Resume */
-@media print {
-    body {
-        background: #ffffff;
-    }
+.construction {
+  text-align: center;
+  color: #b45309;
+  background: #fef3c7;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: bold;
+}
 
-    .resume-container {
-        margin: 0;
-        max-width: 100%;
-        box-shadow: none;
-        border-radius: 0;
-    }
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
 
-    .resume-header {
-        background: #172b4d !important;
-        color: #ffffff !important;
-        print-color-adjust: exact;
-        -webkit-print-color-adjust: exact;
-    }
+@media (max-width: 768px) {
+  main {
+    padding: 12px;
+  }
 
-    a {
-        color: inherit;
-        text-decoration: none;
-    }
+  section {
+    padding: 15px;
+    overflow-x: auto;
+  }
 
-    section,
-    .experience-item,
-    .education-item {
-        break-inside: avoid;
-    }
+  table {
+    min-width: 600px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
 }

@@ -8,158 +8,9 @@
       content="Brian French - Programming, Development, Data Analytics, and Professional Experience Portfolio"
     />
     <title>Brian French | Portfolio</title>
+    <link rel = "stylesheet" href="Style/style.css"
+     
 
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        font-family: Arial, Helvetica, sans-serif;
-        line-height: 1.6;
-        margin: 0;
-        padding: 0;
-        background: #f4f6f9;
-        color: #333;
-      }
-
-      header {
-        background: #1f2937;
-        color: white;
-        text-align: center;
-        padding: 45px 20px;
-      }
-
-      header h1 {
-        margin-bottom: 5px;
-        font-size: 2.5rem;
-      }
-
-      header p {
-        color: #d1d5db;
-      }
-
-      main {
-        max-width: 1100px;
-        margin: 30px auto;
-        padding: 20px;
-      }
-
-      section {
-        background: white;
-        margin-bottom: 25px;
-        padding: 25px;
-        border-radius: 10px;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
-      }
-
-      h2 {
-        color: #1f2937;
-        border-bottom: 2px solid #2563eb;
-        padding-bottom: 10px;
-      }
-
-      h3 {
-        color: #2563eb;
-        margin-top: 25px;
-      }
-      h6 {
-        color: #dce3f3;
-        margin-top: 3px;
-      }
-
-      table {
-        width: 100%;
-        border-collapse: collapse;
-        margin: 15px 0;
-      }
-
-      th,
-      td {
-        border: 1px solid #e5e7eb;
-        padding: 12px;
-        text-align: left;
-        vertical-align: middle;
-      }
-
-      th {
-        background: #1f2937;
-        color: white;
-      }
-
-      tr:nth-child(even) {
-        background: #f9fafb;
-      }
-
-      td img {
-        margin: 3px;
-        max-width: 100%;
-      }
-
-      ul {
-        padding-left: 25px;
-      }
-
-      li {
-        margin-bottom: 8px;
-      }
-
-      a {
-        color: #2563eb;
-        text-decoration: none;
-      }
-
-      a:hover {
-        text-decoration: underline;
-      }
-
-      .experience {
-        border-left: 4px solid #2563eb;
-        padding-left: 18px;
-        margin: 25px 0;
-      }
-
-      .job-title {
-        font-weight: bold;
-        color: #555;
-      }
-
-      .construction {
-        text-align: center;
-        color: #b45309;
-        background: #fef3c7;
-        padding: 15px;
-        border-radius: 8px;
-        font-weight: bold;
-      }
-
-      footer {
-        background: #1f2937;
-        color: white;
-        text-align: center;
-        padding: 25px;
-        margin-top: 40px;
-      }
-
-      @media (max-width: 768px) {
-        main {
-          padding: 12px;
-        }
-
-        section {
-          padding: 15px;
-          overflow-x: auto;
-        }
-
-        table {
-          min-width: 600px;
-        }
-
-        header h1 {
-          font-size: 2rem;
-        }
-      }
-    </style>
   </head>
 
   <body>
@@ -171,7 +22,8 @@
       <table>
         <tr style="display: inline-block">
           <td><a href = "index.html">Home</a></td></td>
-          <td>Projects</td>
+          <td><a href = "projects.html">Projects</a></td>          
+          <td><a href = "Documentation.html">Documentation</a></td>
         </tr>
       </table>
     </header>
@@ -182,8 +34,7 @@
         <h2>Welcome to My Portfolio</h2>
 
         <p>
-          Welcome to my <strong>README</strong>. This repository is dedicated to
-          hosting and presenting my work using <strong>GitHub Pages</strong>.
+         This repository is dedicated to hosting and presenting my work using <strong>GitHub Pages</strong>.
         </p>
 
         <p>
@@ -192,7 +43,6 @@
         </p>
 
         <h3>What You'll Find Here</h3>
-
         <ul>
           <li>
             Web applications (Capstone App):
@@ -201,10 +51,24 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              View Application
-            </a>
+              Launch app
+            </a><p>Project name: Mane Event<br>
+              Frontend: React/vite<br>
+              Backend: ManogoDb<br>
+              Build/ci/cd: Varcel</p>
           </li>
-          <li>Coding experiments</li>
+          <li>Mobile Application <a
+              href="https://maneevnet.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Launch app
+            </a><p>Project name: Recipe app<br>
+              Frontend: dart<br>
+              Backend: google<br>
+              Build: gradle
+              framework: Flutter  
+            </p></li>
           <li>
             Projects highlighting design, development, and problem-solving
             skills
