@@ -79,7 +79,7 @@ This portfolio includes:
 |--------|------------|------|
 | Associate of Science | Columbus State Community College | 2013 |
 | Associate of Science | Community College of the Air Force | 2014 |
-| Bachelor of Science in Computer Science | Franklin University | In Progress |
+| Bachelor of Science in Computer Science | Franklin University | cum laude |
 
 ## Contact  
 If you’d like to connect, collaborate, or provide feedback, feel free to reach out:  
