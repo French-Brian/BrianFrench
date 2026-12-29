@@ -11,6 +11,13 @@ body {
   color: #333;
 }
 
+nav {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 25px 25px;
+}
+
 header {
   background: #1f2937;
   color: white;
@@ -62,17 +69,22 @@ table {
   margin: 15px 0;
 }
 
-th,
+th {
+  font-size: large;
+  padding-block: inherit;
+  text-align: center;
+  color: white;
+}
 td {
-  border: 1px solid #e5e7eb;
+  font-size: 24px;
   padding: 12px;
-  text-align: left;
-  vertical-align: middle;
+  text-align: center;
+  vertical-align: center;
+  color: black;
 }
 
 th {
   background: #1f2937;
-  color: white;
 }
 
 tr:nth-child(even) {
@@ -93,7 +105,7 @@ li {
 }
 
 a {
-  color: #2563eb;
+  color: white;
   text-decoration: none;
 }
 
